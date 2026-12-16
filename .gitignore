@@ -1,8 +1,16 @@
 # Kişisel envanter verileri paylaşılmaz
 *.db
+*.db-wal
+*.db-shm
 *.csv
 *.pdf
+yedekler/
+ayarlar.json
+portable
 
+# Derleme çıktıları
+build/
+dist/
 __pycache__/
 *.pyc
 .venv/
